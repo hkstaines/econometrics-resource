@@ -1,0 +1,24 @@
+# Preface {.unnumbered}
+
+This is an open learning resource for econometrics, designed for learners studying the subject alongside a BSc or MSc. It assumes some prior background in statistics, and all examples draw on global health and development economics contexts.
+
+Code throughout is written in R.
+
+## How to use this resource
+
+Each chapter introduces concepts with plain explanations before working through applied examples. R code is shown and explained step by step, so you can follow along with real data.
+
+## Topics covered
+
+0. Statistical foundations
+1. Simple regression
+2. Properties of regression coefficients and hypothesis testing
+3. Multiple regression
+4. Transformations of variables
+5. Dummy variables
+6. Specification of regression variables
+7. Heteroskedasticity
+8. Stochastic regressors and measurement error
+9. Simultaneous equations and instrumental variables
+10. Binary choice and limited dependent variable models
+11. Panel data

@@ -1,0 +1,23 @@
+# Specification of Regression Variables
+
+Choosing which variables to include in a model — and which to leave out — is one of the most consequential decisions in applied econometrics. Getting it wrong leads to biased estimates.
+
+## Omitted variable bias
+
+*Placeholder.*
+
+## Over-controlling
+
+*Placeholder.*
+
+## Functional form misspecification
+
+*Placeholder.*
+
+## Model selection in practice
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

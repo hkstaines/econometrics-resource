@@ -1,0 +1,23 @@
+# Transformations of Variables
+
+Relationships between variables are not always linear. Transforming variables — taking logarithms, squaring, or using other functions — lets us model a wider range of relationships while still using the linear regression framework.
+
+## Why transform variables?
+
+*Placeholder.*
+
+## Logarithmic transformations
+
+*Placeholder.*
+
+## Quadratic and polynomial terms
+
+*Placeholder.*
+
+## Interpreting transformed coefficients
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

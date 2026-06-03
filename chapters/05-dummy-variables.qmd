@@ -1,0 +1,19 @@
+# Dummy Variables
+
+Categorical variables — country, treatment group, time period — cannot be used directly in a regression. Dummy variables encode categories as 0/1 indicators so they can be included.
+
+## What is a dummy variable?
+
+*Placeholder.*
+
+## The dummy variable trap
+
+*Placeholder.*
+
+## Interaction terms
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

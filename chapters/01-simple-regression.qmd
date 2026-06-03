@@ -1,0 +1,19 @@
+# Simple Regression
+
+Simple linear regression models the relationship between one outcome variable and one explanatory variable. It is the foundation of everything that follows.
+
+## The regression model
+
+*Placeholder.*
+
+## Estimating the line: ordinary least squares
+
+*Placeholder.*
+
+## Interpreting the coefficients
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

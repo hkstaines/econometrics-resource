@@ -1,0 +1,23 @@
+# Properties of Regression Coefficients and Hypothesis Testing
+
+What makes OLS a good estimator? This chapter looks at the statistical properties of regression coefficients and shows how to test whether they are meaningfully different from zero.
+
+## Unbiasedness and efficiency
+
+*Placeholder.*
+
+## The Gauss-Markov theorem
+
+*Placeholder.*
+
+## Sampling distributions of the coefficients
+
+*Placeholder.*
+
+## Hypothesis tests and confidence intervals
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

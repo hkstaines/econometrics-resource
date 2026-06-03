@@ -1,0 +1,23 @@
+# Heteroskedasticity
+
+OLS assumes that the variance of the error term is constant across all observations. When this fails — a condition called heteroskedasticity — standard errors are wrong, even if the coefficient estimates are not.
+
+## What is heteroskedasticity?
+
+*Placeholder.*
+
+## Consequences for inference
+
+*Placeholder.*
+
+## Detecting heteroskedasticity
+
+*Placeholder.*
+
+## Robust standard errors
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

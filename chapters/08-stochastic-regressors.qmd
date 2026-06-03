@@ -1,0 +1,19 @@
+# Stochastic Regressors and Measurement Error
+
+OLS assumes the explanatory variables are measured precisely. In practice, data are often noisy. This chapter explores what happens when the regressors themselves are random or measured with error.
+
+## Stochastic regressors: does it matter?
+
+*Placeholder.*
+
+## Classical measurement error in the dependent variable
+
+*Placeholder.*
+
+## Classical measurement error in the explanatory variable
+
+*Placeholder.*
+
+## Non-classical measurement error
+
+*Placeholder.*

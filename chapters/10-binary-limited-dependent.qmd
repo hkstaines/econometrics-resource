@@ -1,0 +1,23 @@
+# Binary Choice and Limited Dependent Variable Models
+
+When the outcome variable takes only two values — or is otherwise constrained — linear regression can give nonsensical predictions. Logit and probit models are designed for these situations.
+
+## The linear probability model and its limits
+
+*Placeholder.*
+
+## The logit model
+
+*Placeholder.*
+
+## The probit model
+
+*Placeholder.*
+
+## Interpreting marginal effects
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

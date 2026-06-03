@@ -1,0 +1,15 @@
+# Statistical Foundations
+
+Before diving into econometrics, this chapter reviews the statistical building blocks you will use throughout: probability, distributions, and hypothesis testing. If these feel familiar, use this chapter as a reference. If they feel shaky, it is worth spending time here before moving on.
+
+## Probability
+
+*Placeholder.*
+
+## Distributions
+
+*Placeholder.*
+
+## Hypothesis testing
+
+*Placeholder.*

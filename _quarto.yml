@@ -1,0 +1,36 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Econometrics: A Learning Resource"
+  repo-url: https://github.com/helenkaystaines/econometrics-resource
+  chapters:
+    - index.qmd
+    - chapters/00-stats-foundations.qmd
+    - chapters/01-simple-regression.qmd
+    - chapters/02-regression-properties.qmd
+    - chapters/03-multiple-regression.qmd
+    - chapters/04-transformations.qmd
+    - chapters/05-dummy-variables.qmd
+    - chapters/06-specification.qmd
+    - chapters/07-heteroskedasticity.qmd
+    - chapters/08-stochastic-regressors.qmd
+    - chapters/09-iv-simultaneous-equations.qmd
+    - chapters/10-binary-limited-dependent.qmd
+    - chapters/11-panel-data.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    number-sections: true
+    df-print: paged
+  pdf:
+    documentclass: scrbook
+    toc: true
+
+execute:
+  freeze: auto

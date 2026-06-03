@@ -1,0 +1,23 @@
+# Multiple Regression
+
+Most outcomes are shaped by more than one factor. Multiple regression extends simple regression to include several explanatory variables at once, letting us hold other things equal when estimating each variable's effect.
+
+## Adding more explanatory variables
+
+*Placeholder.*
+
+## Interpreting coefficients in a multiple regression
+
+*Placeholder.*
+
+## Goodness of fit
+
+*Placeholder.*
+
+## Joint hypothesis tests
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*

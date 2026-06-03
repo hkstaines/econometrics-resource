@@ -1,0 +1,27 @@
+# Simultaneous Equations and Instrumental Variables
+
+When causality runs in both directions — or when a regressor is correlated with the error for any reason — OLS is biased. Instrumental variables (IV) estimation offers a way forward.
+
+## The endogeneity problem
+
+*Placeholder.*
+
+## Simultaneous equations bias
+
+*Placeholder.*
+
+## Instrumental variables: the idea
+
+*Placeholder.*
+
+## Two-stage least squares (2SLS)
+
+*Placeholder.*
+
+## What makes a good instrument?
+
+*Placeholder.*
+
+## A worked example in R
+
+*Placeholder.*
